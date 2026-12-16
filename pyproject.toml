@@ -1,4 +1,6 @@
 [project]
+classifiers = ["License :: OSI Approved :: MIT License", "Programming Language :: Python :: 3"]
+license = {text = "MIT"}
 name = "family-hub"
 version = "0.1.0"
 description = "Add your description here"
@@ -68,3 +70,6 @@ quote-style = "double"
 dev = [
     "pytest>=9.0",
 ]
+
+[project.urls]
+Repository = "https://github.com/starlink-awaken/omostation-family-hub"
