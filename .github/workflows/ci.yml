@@ -45,7 +45,7 @@ jobs:
           python-version: "3.13"
       - uses: astral-sh/setup-uv@v6
       - run: uv sync --frozen
-      - run: uv run --with pytest-cov pytest --cov=src --cov-report=term-missing tests -q || true
+      - run: uv run --with pytest-cov pytest --cov=src --cov-report=term-missing tests -q
 
   dashboard:
     runs-on: ubuntu-latest
