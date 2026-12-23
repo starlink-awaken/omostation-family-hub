@@ -33,6 +33,10 @@ Thumbs.db
 
 # ── Testing ──
 coverage/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
 .nyc_output/
 .omc/
 *.tmp
