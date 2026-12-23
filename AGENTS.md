@@ -2,7 +2,7 @@
 type: ssot
 owner: governance-team
 last_updated: 2026-09-03
-last-reviewed: 2026-09-18
+last-reviewed: 2026-12-23
 
 lifecycle: entry
 status: active
@@ -45,6 +45,7 @@ uv run pytest "tests/" -q
 
 - `本地 SQLite/家庭数据不要提交。`
 - LLM Gateway 地址以环境变量和端口注册表为准。
+- `bun.lock` 与 `uv.lock` 均跟踪入库，变更依赖后须同步提交；`.pytest_cache/`、`.ruff_cache/`、`*.egg-info/` 等本地缓存/构建元数据不入库。
 
 ## Verification
 
