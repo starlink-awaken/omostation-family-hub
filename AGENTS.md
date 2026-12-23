@@ -43,6 +43,8 @@ uv run pytest "tests/" -q
 
 ## Gotchas
 
+- Dependabot 语言依赖分组仅含 minor/patch（`update-types`），跨大版本单独开 PR；`groups` 配 `patterns: ["*"]` 会绕过 `ignore` 的 semver-major 限制。
+
 - `本地 SQLite/家庭数据不要提交。`
 - LLM Gateway 地址以环境变量和端口注册表为准。
 - `bun.lock` 与 `uv.lock` 均跟踪入库，变更依赖后须同步提交；`.pytest_cache/`、`.ruff_cache/`、`*.egg-info/` 等本地缓存/构建元数据不入库。
